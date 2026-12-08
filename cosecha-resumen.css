@@ -491,3 +491,7 @@ body.light-mode .thc-p-haymitch { --thc-pink: #a0581c; }
 @keyframes thc-scroll { to { transform: translateX(-50%); } }
 @keyframes thc-blink { 50% { opacity: 0.25; } }
 @keyframes thc-spin { to { transform: rotate(360deg); } }
+.thc-embers { position: absolute; z-index: 0; height: auto; pointer-events: none; filter: drop-shadow(0 0 10px rgba(255, 120, 30, 0.35)); }
+.thc-photo { z-index: 1; }
+.thc-person .thc-embers { left: calc(50% - 59px); top: 14.7px; width: 146px; }
+.thc-person-name { position: relative; z-index: 1; }
