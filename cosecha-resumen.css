@@ -541,3 +541,6 @@ body.light-mode .thc-p-haymitch { --thc-pink: #a0581c; }
 .thc-foot span { display: flex; align-items: center; gap: 8px; min-width: 0; text-align: center; line-height: 1.45; }
 .thc-foot span::before,
 .thc-foot span::after { content: "✦"; flex: none; }
+.thc-cover { background: linear-gradient(120deg, #e0609a, #d9a24f); }
+.thc-cover img { mix-blend-mode: luminosity; opacity: 0.92; filter: contrast(1.08) brightness(1.02); }
+.thc-cover::after { background: linear-gradient(180deg, transparent 50%, rgba(20, 17, 16, 0.45)), linear-gradient(120deg, rgba(224, 96, 154, 0.28), rgba(217, 162, 79, 0.24)); }
