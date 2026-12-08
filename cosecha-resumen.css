@@ -365,7 +365,7 @@ body.light-mode .thc .thc-text i { color: #8a5a22; }
 }
 .thc-person .thc-photo { width: 112px; height: 112px; }
 .thc-person-name { margin-top: 24px; font-size: 19px; font-style: italic; color: var(--thc-pink); }
-.thc-person-data {
+.thc-data {
   margin-top: 4px;
   font-family: 'Cinzel', serif;
   font-size: 8.5px;
